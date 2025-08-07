@@ -1,0 +1,23 @@
+{
+    "fotos": [
+      {   
+          "id": "1",
+          "imagem": "https://i.postimg.cc/jSvG9tfX/20250731-135726.jpg", 
+          "legenda": "descontrair a mente", 
+          "data": "31.07.2025"
+      },
+      { 
+          "id": "2",
+          "imagem": "https://i.postimg.cc/639xqcZ9/20250731-135826.jpg", 
+          "legenda": "vice do intercurso", 
+          "data": "31.07.2025"
+  },
+      { 
+          "id": "3",
+          "imagem": "https://i.postimg.cc/sgSkJq9j/20250731-135925.jpg", 
+          "legenda": "primeiro local que eu fui", 
+          "data": "31.07.2025"
+      }
+    ]
+  }
+  
